@@ -25,6 +25,7 @@ header {
   position: fixed;
   bottom: 0;
   left: 0;
+  z-index: 100;
   width: 100%;
   height: 130px;
   background: #fff;
@@ -73,6 +74,34 @@ header .emblem {
 #gnb a::before {
   color: #e36e5f;
 }
+#gnb .sub {
+  position: absolute;
+  bottom: 110px;
+  margin-left: -11px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease-in-out;
+}
+#gnb .sub ul {
+  display: block;
+}
+#gnb .sub li {
+  border: 0;
+  background: #fff;
+  padding: 7px 14px 3px;
+  margin-bottom: 1px;
+}
+#gnb .sub li:first-child {
+  border-radius: 3px 3px 0 0;
+}
+#gnb .sub a {
+  border: 0;
+}
+#gnb li:hover .sub {
+  opacity: 1;
+  visibility: visible;
+  bottom: 130px;
+}
 
 .counter ul {
   counter-reset: menu;
@@ -82,4 +111,112 @@ header .emblem {
 }
 .counter li a::before {
   content: "0" counter(menu) " ";
+}
+.counter li li a::before {
+  content: counters(menu, ".") " ";
+}
+
+.sns ul {
+  display: flex;
+  padding: 28px 11px 11px;
+  gap: 6px;
+  border-left: 1px solid #ccc;
+}
+.sns a {
+  width: 24px;
+  height: 24px;
+}
+.sns .fb {
+  background-position: 0 -609px;
+}
+.sns .fb:hover {
+  background-position: 0 -633px;
+}
+.sns .tw {
+  background-position: 0 -561px;
+}
+.sns .tw:hover {
+  background-position: 0 -585px;
+}
+.sns .rss {
+  background-position: 0 -513px;
+}
+.sns .rss:hover {
+  background-position: 0 -537px;
+}
+
+#language {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: #e36e5f;
+  font: 14px/46px "Arial";
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0 20px;
+  color: #eea79e;
+  border-radius: 2px 0 0;
+}
+#language ul {
+  display: flex;
+}
+#language li::after {
+  content: "/";
+  padding: 0 8px;
+}
+#language li:last-child::after {
+  display: none;
+}
+#language a {
+  color: #fff;
+}
+
+#main_view {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+#main_view .slide {
+  display: flex;
+}
+#main_view .view {
+  width: 100%;
+  height: 100vh;
+  flex-shrink: 0;
+  background: no-repeat center center;
+  background-size: cover;
+}
+#main_view .view1 {
+  background-image: url("../images/slide-1.jpg");
+}
+#main_view .view2 {
+  background-image: url("../images/slide-2.jpg");
+}
+#main_view .view3 {
+  background-image: url("../images/slide-3.jpg");
+}
+#main_view .pager {
+  position: absolute;
+  top: 70px;
+  right: 20px;
+}
+#main_view .pager span {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.8);
+  margin-left: 4px;
+  box-shadow: 0 1px 1px rgba(255, 255, 255, 0.2666666667), 0 1px 1px rgba(0, 0, 0, 0.5333333333) inset;
+  cursor: pointer;
+}
+#main_view .pager .active::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 3px;
+  background: #e36e5f;
 }/*# sourceMappingURL=style.css.map */
