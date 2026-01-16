@@ -19,6 +19,9 @@
 
   <!--swiper-->
   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!--jquery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
 <body>
   <header>
@@ -83,17 +86,53 @@
         <li><a href="#">sv</a></li>
       </ul>
     </div><!--//#language-->
+
+    <a href="#" class="menu_btn"></a>
   </header>
 
-  <section id="main_view">
+  <section id="main_view" class="font">
     <div class="slide">
-      <article class="view view1"></article>
-      <article class="view view2"></article>
-      <article class="view view3"></article>
+      <article class="view view1">
+        <h3>Muumilaaksosta Muumimuseo!</h3>
+        <a href="#" class="arrow">Siirry Muumimuseon sivulle!</a>
+      </article>
+      <article class="view view2">
+        <h3>Muumilaakso on sulkeutunut</h3>
+        <a href="#" class="arrow">lue lisää</a><!--alt + 0228-->
+      </article>
+      <article class="view view3">
+        <h3>Muumilaakson jäähyväiset</h3>
+        <a href="#" class="arrow">29.-30.10.2016</a>
+      </article>
     </div><!--//slider-->
     <div class="pager"></div>
+    <div class="btns">
+      <a class="prev"><i class="img">이전</i></a>
+      <a class="next"><i class="img">다음</i></a>
+    </div>
   </section><!--//#main_view-->
 
+  <section id="notice">
+    <h3 class="font arrow">Ajankohtaista</h3>
+    <ul>
+      <li><a href="#">Muumilaakso on sulkeutunut!
+        <span>31.10.2016</span></a></li>
+      <li><a href="#">Muumilaakson jäähyväiset 29.-30.10.2016
+        <span>26.10.2016</span></a></li>
+      <li><a href="#">Muumimuseon uudet nettisivut on avattu!
+        <span>30.09.2016</span></a></li>
+      <li><a href="#">Muumimuseon avautuminen siirtyy viikolla
+        <span>27.09.2016</span></a></li>
+    </ul>
+  </section><!--//#notice-->
+
+  <nav id="main_menu" class="font counter"></nav>
+
+  <footer>
+    <address>Pictures &copy; 2016 Moomin Characters&trade;<br>
+      Content &copy; 2016 Muumilaakso<br>
+      Tampereen kaupunki</address>
+  </footer>
 
   <script src="./js/script.js"></script>
 </body>
